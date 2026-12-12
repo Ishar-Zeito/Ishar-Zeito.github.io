@@ -1,0 +1,761 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ishar Zeito — AI Business Solutions Developer</title>
+  <meta name="description" content="Portfolio of Ishar Zeito — AI Business Solutions Developer at Zelly building business applications and automation on Azure, Power Platform and Dynamics 365. KTH Computer Engineering graduate and Microsoft Certified.">
+  <meta name="author" content="Ishar Zeito">
+  <meta name="robots" content="index, follow">
+  <meta name="google-site-verification" content="iMi5QggH5GC9cC6lqTkn7UHA4E930qmiPXuA-iKfxmA">
+  <link rel="canonical" href="https://ishar-zeito.github.io/">
+
+  <!-- Open Graph / sociala medier -->
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="Ishar Zeito">
+  <meta property="og:title" content="Ishar Zeito — AI Business Solutions Developer">
+  <meta property="og:description" content="AI Business Solutions Developer building business applications and automation on Azure, Power Platform and Dynamics 365. KTH Computer Engineering graduate and Microsoft Certified.">
+  <meta property="og:url" content="https://ishar-zeito.github.io/">
+  <meta property="og:image" content="https://ishar-zeito.github.io/assets/images/IsharZeito.png">
+  <meta property="og:image:width" content="800">
+  <meta property="og:image:height" content="800">
+  <meta property="og:image:alt" content="Ishar Zeito">
+  <meta property="og:locale" content="en_US">
+  <meta property="profile:first_name" content="Ishar">
+  <meta property="profile:last_name" content="Zeito">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Ishar Zeito — AI Business Solutions Developer">
+  <meta name="twitter:description" content="AI Business Solutions Developer building business applications and automation on Azure, Power Platform and Dynamics 365.">
+  <meta name="twitter:image" content="https://ishar-zeito.github.io/assets/images/IsharZeito.png">
+
+  <!-- Strukturerad data (schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://ishar-zeito.github.io/",
+    "name": "Ishar Zeito — AI Business Solutions Developer",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://ishar-zeito.github.io/#person",
+      "name": "Ishar Zeito",
+      "givenName": "Ishar",
+      "familyName": "Zeito",
+      "url": "https://ishar-zeito.github.io/",
+      "image": "https://ishar-zeito.github.io/assets/images/IsharZeito.png",
+      "jobTitle": "AI Business Solutions Developer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Zelly AB"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "KTH Royal Institute of Technology"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Stockholm",
+        "addressCountry": "SE"
+      },
+      "knowsAbout": ["Microsoft Azure", "Power Platform", "Dynamics 365", "Business Automation", "Artificial Intelligence", "Azure OpenAI"],
+      "sameAs": [
+        "https://github.com/Ishar-Zeito",
+        "https://www.linkedin.com/in/ishar-zeito-8b04b7224/"
+      ]
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css?v=3">
+</head>
+<body>
+
+  <!-- Theme Toggle -->
+  <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+    <svg class="theme-toggle__sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    <svg class="theme-toggle__moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+  </button>
+
+  <!-- Theme transition overlay -->
+  <div class="theme-overlay" id="themeOverlay" aria-hidden="true">
+    <svg width="0" height="0" style="position:absolute">
+      <defs>
+        <clipPath id="liquidClipMain" clipPathUnits="objectBoundingBox">
+          <path id="liquidPathMain" d="M1.2,0 L1.2,1 L1.5,1 L1.5,0 Z"/>
+        </clipPath>
+      </defs>
+    </svg>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+      <div class="hero__grid"><canvas id="heroCanvas"></canvas></div>
+    </div>
+    <div class="hero__content">
+      <h1 class="hero__name">Ishar Zeito</h1>
+      <p class="hero__title">
+        <span class="hero__typed" id="typedText"></span>
+        <span class="hero__cursor">|</span>
+      </p>
+      <nav class="hero__nav">
+        <a href="#about" class="hero-nav-btn hero-nav-btn--h">About</a>
+        <a href="#experience" class="hero-nav-btn hero-nav-btn--l">Experience</a>
+        <a href="#projects" class="hero-nav-btn hero-nav-btn--n">Projects</a>
+        <a href="#skills" class="hero-nav-btn hero-nav-btn--q">Skills</a>
+        <a href="#contact" class="hero-nav-btn hero-nav-btn--x">Contact</a>
+      </nav>
+    </div>
+    <a href="#about" class="hero__scroll">
+      <svg class="hero__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="24" height="24"><path d="M7 13l5 5 5-5M7 6l5 5 5-5"/></svg>
+    </a>
+  </section>
+
+  <!-- About Section -->
+  <section class="section about" id="about">
+    <div class="container">
+      <h2 class="section__title reveal"><span class="letter" style="--i:0">A</span><span class="letter" style="--i:1">b</span><span class="letter" style="--i:2">o</span><span class="letter" style="--i:3">u</span><span class="letter" style="--i:4">t</span><span class="letter" style="--i:5">&nbsp;</span><span class="letter" style="--i:6">M</span><span class="letter" style="--i:7">e</span></h2>
+      <div class="about__grid">
+        <div class="about__text reveal">
+          <p>I'm an AI Business Solutions Developer at Zelly, a Microsoft partner within Aderian Group. I design, build and run business applications and automation on Azure, Power Platform and Dynamics 365 &mdash; from requirements and architecture to production roll-out and user feedback.</p>
+          <p>I hold a Bachelor of Science in Engineering in Computer Engineering from KTH Royal Institute of Technology, where my thesis evaluated the reliability of LLM-generated insights in automated cloud reporting, and I'm Microsoft Certified as an AI Transformation Leader and AI Business Professional. I care about solutions that are explainable, secure and actually used.</p>
+        </div>
+        <div class="about__image reveal">
+          <img src="assets/images/IsharZeito.png" alt="Ishar Zeito" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="section experience" id="experience">
+    <div class="container">
+      <h2 class="section__title reveal"><span class="letter" style="--i:0">E</span><span class="letter" style="--i:1">x</span><span class="letter" style="--i:2">p</span><span class="letter" style="--i:3">e</span><span class="letter" style="--i:4">r</span><span class="letter" style="--i:5">i</span><span class="letter" style="--i:6">e</span><span class="letter" style="--i:7">n</span><span class="letter" style="--i:8">c</span><span class="letter" style="--i:9">e</span></h2>
+      <div class="timeline">
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <span class="timeline__date">Jun 2026 &ndash; Present</span>
+              <span class="timeline__type">Full-time</span>
+            </div>
+            <h3 class="timeline__title">AI Business Solutions Developer</h3>
+            <span class="timeline__company">Zelly AB (Aderian Group) &middot; Stockholm</span>
+            <p class="timeline__description">Design, build and run business applications and automation for Zelly and other Aderian Group companies. Developed and own a licence-invoicing automation from ALSO to Dynamics 365 Business Central, live in production since Oct 2026 and rolling out across group companies. Sole developer of Zelly's internal project-delivery platform, a Power Apps code app on Dataverse live since Sep 2026. Continue developing Report Engine and build proofs of concept in identity and security.</p>
+            <div class="timeline__tech">
+              <span class="tech-badge">Power Apps</span>
+              <span class="tech-badge">Dataverse</span>
+              <span class="tech-badge">Business Central</span>
+              <span class="tech-badge">Azure Functions</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Vue 3</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Azure DevOps</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <span class="timeline__date">Mar 2026 &ndash; May 2026</span>
+              <span class="timeline__type">Thesis</span>
+            </div>
+            <h3 class="timeline__title">Bachelor Thesis Student</h3>
+            <span class="timeline__company">Zelly AB &middot; Stockholm</span>
+            <p class="timeline__description">Co-developed Report Engine with a fellow KTH student: a multi-tenant reporting platform for managed service providers with 80+ data modules across Microsoft 365, Azure, Intune, Dynamics 365 and Power Platform, Azure OpenAI summaries and scheduled PDF reports. Evaluated five LLM configurations for reliable AI-generated report summaries.</p>
+            <div class="timeline__tech">
+              <span class="tech-badge">Vue 3</span>
+              <span class="tech-badge">TypeScript</span>
+              <span class="tech-badge">Azure Functions</span>
+              <span class="tech-badge">Azure OpenAI</span>
+              <span class="tech-badge">Entra ID</span>
+              <span class="tech-badge">RBAC</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <span class="timeline__date">Jun 2025 &ndash; Sep 2025</span>
+              <span class="timeline__type">Part-time</span>
+            </div>
+            <h3 class="timeline__title">IT Technician &amp; Web Developer</h3>
+            <span class="timeline__company">GRFOOD &middot; S&ouml;dert&auml;lje</span>
+            <p class="timeline__description">Provided IT support resolving hardware, software, and network issues. Managed full hosting lifecycle: purchased domain, provisioned Hetzner VPS, configured Nginx with HTTPS, set up automated backups, and deployed with Docker.</p>
+            <div class="timeline__tech">
+              <span class="tech-badge">Linux</span>
+              <span class="tech-badge">Nginx</span>
+              <span class="tech-badge">Docker</span>
+              <span class="tech-badge">IT Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <span class="timeline__date">Apr 2025 &ndash; Jun 2025</span>
+              <span class="timeline__type">Apprenticeship</span>
+            </div>
+            <h3 class="timeline__title">Full Stack Developer</h3>
+            <span class="timeline__company">GRFOOD &middot; Remote</span>
+            <p class="timeline__description">Built Grfood Orders &mdash; a full-stack ordering platform with React and Tailwind CSS on the frontend, Java, Spring Boot, and Hibernate ORM on the backend. Implemented Keycloak JWT authentication, PDF generation, and admin tools for product/category management.</p>
+            <div class="timeline__tech">
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Java</span>
+              <span class="tech-badge">Spring Boot</span>
+              <span class="tech-badge">Keycloak</span>
+              <span class="tech-badge">MariaDB</span>
+              <span class="tech-badge">Docker</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <span class="timeline__date">May 2024 &ndash; Sep 2024</span>
+              <span class="timeline__type">Internship</span>
+            </div>
+            <h3 class="timeline__title">Full Stack Developer</h3>
+            <span class="timeline__company">Luday SE &middot; Remote</span>
+            <p class="timeline__description">Built backend APIs with Python, Next.js and Flask, integrated data with JSON, and developed frontend features in React. Designed user flows and prototypes in Figma. Contributed to social media, project management, and fintech applications.</p>
+            <div class="timeline__tech">
+              <span class="tech-badge">Python</span>
+              <span class="tech-badge">Next.js</span>
+              <span class="tech-badge">Flask</span>
+              <span class="tech-badge">React</span>
+              <span class="tech-badge">Figma</span>
+              <span class="tech-badge">Bitbucket</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline__item reveal">
+          <div class="timeline__dot"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
+              <span class="timeline__date">Oct 2022 &ndash; Jun 2025</span>
+              <span class="timeline__type">Full-time &rarr; Part-time</span>
+            </div>
+            <h3 class="timeline__title">Deputy Team Leader &amp; Logistics</h3>
+            <span class="timeline__company">Scania Sverige &middot; S&ouml;dert&auml;lje</span>
+            <p class="timeline__description">Trained new staff, managed various work positions, participated in development meetings, and resolved issues to enhance workflow and efficiency. Transitioned to part-time from 2024.</p>
+            <div class="timeline__tech">
+              <span class="tech-badge">Leadership</span>
+              <span class="tech-badge">Logistics</span>
+              <span class="tech-badge">Microsoft 365</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications Section -->
+  <section class="section credentials" id="credentials">
+    <div class="container">
+      <h2 class="section__title reveal"><span class="letter" style="--i:0">E</span><span class="letter" style="--i:1">d</span><span class="letter" style="--i:2">u</span><span class="letter" style="--i:3">c</span><span class="letter" style="--i:4">a</span><span class="letter" style="--i:5">t</span><span class="letter" style="--i:6">i</span><span class="letter" style="--i:7">o</span><span class="letter" style="--i:8">n</span><span class="letter" style="--i:9">&nbsp;</span><span class="letter" style="--i:10">&amp;</span><span class="letter" style="--i:11">&nbsp;</span><span class="letter" style="--i:12">C</span><span class="letter" style="--i:13">e</span><span class="letter" style="--i:14">r</span><span class="letter" style="--i:15">t</span><span class="letter" style="--i:16">i</span><span class="letter" style="--i:17">f</span><span class="letter" style="--i:18">i</span><span class="letter" style="--i:19">c</span><span class="letter" style="--i:20">a</span><span class="letter" style="--i:21">t</span><span class="letter" style="--i:22">i</span><span class="letter" style="--i:23">o</span><span class="letter" style="--i:24">n</span><span class="letter" style="--i:25">s</span></h2>
+
+      <div class="projects__grid">
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Education &middot; Degree</span>
+            <h3 class="project-card__title">Bachelor of Science in Engineering, Computer Engineering</h3>
+            <span class="project-card__meta">KTH Royal Institute of Technology &middot; 2026</span>
+          </div>
+          <p class="project-card__description">180 ECTS degree within the Degree Programme in Computer Engineering. Bachelor's thesis (15 ECTS) with Zelly AB on the reliability of LLM-generated insights in automated cloud reporting. Key coursework: FullStack Development &amp; DevOps, Distributed Information Systems, Database Technology, Algorithms &amp; Data Structures.</p>
+          <div class="project-card__links">
+            <a href="https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-382849" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Read Thesis
+            </a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Certifications &middot; Microsoft</span>
+            <h3 class="project-card__title">Microsoft Certified</h3>
+            <span class="project-card__meta">Microsoft Learn &middot; 2026</span>
+          </div>
+          <p class="project-card__description"><strong>AI Transformation Leader</strong> (Exam AB-731, Oct 2026) &mdash; driving AI adoption from a business perspective.<br><strong>AI Business Professional</strong> (Exam AB-730, Sep 2026) &mdash; using Microsoft Copilot and agents in everyday workflows.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">AB-731</span>
+            <span class="tech-badge">AB-730</span>
+            <span class="tech-badge">Microsoft Copilot</span>
+            <span class="tech-badge">AI Agents</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://learn.microsoft.com/en-us/users/IsharZeito-3452/credentials/910A4C614A91A69E" class="btn btn--wipe" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Verify AB-731
+            </a>
+            <a href="https://learn.microsoft.com/en-us/users/IsharZeito-3452/credentials/A7AD3DBAE99B8E0C" class="btn btn--wipe" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              Verify AB-730
+            </a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="section projects" id="projects">
+    <div class="container">
+      <h2 class="section__title reveal"><span class="letter" style="--i:0">P</span><span class="letter" style="--i:1">r</span><span class="letter" style="--i:2">o</span><span class="letter" style="--i:3">j</span><span class="letter" style="--i:4">e</span><span class="letter" style="--i:5">c</span><span class="letter" style="--i:6">t</span><span class="letter" style="--i:7">s</span></h2>
+
+      <div class="projects__grid">
+
+        <!-- Project: Licence-Invoicing Automation -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Zelly AB &middot; Business Automation</span>
+            <h3 class="project-card__title">Licence-Invoicing Automation</h3>
+            <span class="project-card__meta">ALSO &rarr; Dynamics 365 Business Central &middot; 2026</span>
+          </div>
+          <p class="project-card__description">An application I developed and own that automates monthly cloud-licence invoicing from ALSO to Business Central. It imports licence data from the ALSO API, reads supplier PDF invoices, matches customers and items deterministically with human review, and creates sales and purchase invoices with margins, deferrals and invoice splitting. Live since Oct 2026 and rolling out across group companies, with a Swedish/Norwegian/English UI, an exceptions workflow and margin reporting.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Business Central</span>
+            <span class="tech-badge">ALSO API</span>
+            <span class="tech-badge">Custom APIs</span>
+            <span class="tech-badge">PDF Parsing</span>
+            <span class="tech-badge">Jaccard Matching</span>
+            <span class="tech-badge">Human-in-the-Loop</span>
+          </div>
+        </article>
+
+        <!-- Project: Project-Delivery Platform -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Zelly AB &middot; Power Platform</span>
+            <h3 class="project-card__title">Project-Delivery Platform</h3>
+            <span class="project-card__meta">Power Apps code app &middot; 2026</span>
+          </div>
+          <p class="project-card__description">Zelly's internal project-delivery platform, where I'm the sole developer. Built as a Power Apps code app on Dataverse and Dynamics 365 and live since Sep 2026: dashboard, task list, Kanban board, drag-and-drop Gantt timeline, workload and team-pulse check-ins, leave management and time registration on desktop, tablet and mobile. Role-based access for five roles, plus a privacy-first AI feature that turns Teams meeting transcripts into suggested milestones, tasks and risks for human approval.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Power Apps</span>
+            <span class="tech-badge">Dataverse</span>
+            <span class="tech-badge">Dynamics 365</span>
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">RBAC</span>
+            <span class="tech-badge">Microsoft Teams</span>
+          </div>
+        </article>
+
+        <!-- Project: Zelly Report Engine -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Bachelor Thesis &middot; Cloud Platform</span>
+            <h3 class="project-card__title">Zelly Report Engine</h3>
+            <span class="project-card__meta">Zelly AB &middot; 2026</span>
+          </div>
+          <p class="project-card__description">A multi-tenant reporting platform for managed service providers, co-developed as my bachelor thesis and further developed at Zelly. 80+ data modules across Microsoft 365, Azure, Intune, Dynamics 365, Power Platform and third-party security tools, Azure OpenAI summaries, scheduled PDF reports by email, Word export, RBAC and audit logging, with CI/CD in Azure DevOps.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Vue 3</span>
+            <span class="tech-badge">TypeScript</span>
+            <span class="tech-badge">Azure Functions</span>
+            <span class="tech-badge">Azure OpenAI</span>
+            <span class="tech-badge">Graph API</span>
+            <span class="tech-badge">Entra ID</span>
+            <span class="tech-badge">Redis</span>
+            <span class="tech-badge">Bicep</span>
+          </div>
+        </article>
+
+        <!-- Project: Grfood Orders -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Full-Stack &middot; Ordering Platform</span>
+            <h3 class="project-card__title">Grfood Orders</h3>
+            <span class="project-card__meta">GRFOOD &middot; 2025</span>
+          </div>
+          <p class="project-card__description">A full-stack ordering platform with role-based authentication, PDF generation for orders, and admin tools for product and category management. Features responsive UI components with drag-and-drop functionality and secure JWT-based authentication via Keycloak.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">Tailwind CSS</span>
+            <span class="tech-badge">Java</span>
+            <span class="tech-badge">Spring Boot</span>
+            <span class="tech-badge">Hibernate ORM</span>
+            <span class="tech-badge">Keycloak</span>
+            <span class="tech-badge">MariaDB</span>
+            <span class="tech-badge">Docker</span>
+            <span class="tech-badge">REST APIs</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://github.com/Ishar-Zeito/Grupp-F" class="btn btn--wipe" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="margin-right:8px"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://youtu.be/h6CWAcOM0Xc" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="margin-right:8px"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              Trailer
+            </a>
+          </div>
+        </article>
+
+        <!-- Project: Tomario Wars -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Game Development &middot; University Project</span>
+            <h3 class="project-card__title">Tomario Wars</h3>
+            <span class="project-card__meta">KTH Royal Institute of Technology &middot; 2024</span>
+          </div>
+          <p class="project-card__description">A custom 2D game engine and multiplayer top-down shooter built from scratch. Features tile-based rendering, spritesheet animations, collision detection, and a self-built UI layer. TCP-based client-server networking with a custom protocol for real-time multiplayer. Cross-platform build system via Make.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">C</span>
+            <span class="tech-badge">SDL2</span>
+            <span class="tech-badge">SDL2_Net</span>
+            <span class="tech-badge">TCP Networking</span>
+            <span class="tech-badge">Custom Engine</span>
+            <span class="tech-badge">Make</span>
+            <span class="tech-badge">Agile / Scrum</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://github.com/sajadisam/Zombie_Hunter" class="btn btn--wipe" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="margin-right:8px"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://youtu.be/bDD8fmJGab8" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="margin-right:8px"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              Trailer
+            </a>
+          </div>
+        </article>
+
+        <!-- Project: StepChallenge -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Mobile App &middot; Android</span>
+            <h3 class="project-card__title">StepChallenge</h3>
+            <span class="project-card__meta">Side Project &middot; 2025</span>
+          </div>
+          <p class="project-card__description">A native Android app with Jetpack Compose and MVVM architecture. Integrates Health Connect for step, calorie, and distance data, Firebase for authentication, cloud sync, and real-time leaderboards, Room for local persistence, and a foreground service with push notifications for continuous tracking.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Kotlin</span>
+            <span class="tech-badge">Jetpack Compose</span>
+            <span class="tech-badge">Firebase</span>
+            <span class="tech-badge">Health Connect</span>
+            <span class="tech-badge">Room</span>
+            <span class="tech-badge">MVVM</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://github.com/Majd04/StepChallenge" class="btn btn--wipe" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="margin-right:8px"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+              GitHub
+            </a>
+            <a href="https://youtu.be/OFPz20yF_5U" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16" style="margin-right:8px"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              Trailer
+            </a>
+          </div>
+        </article>
+
+        <!-- Project: Luday Web Platforms -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Full-Stack &middot; Internship</span>
+            <h3 class="project-card__title">Luday Web Platforms</h3>
+            <span class="project-card__meta">Luday SE &middot; 2024</span>
+          </div>
+          <p class="project-card__description">Contributed to multiple web platforms during a full-stack internship — social media, project management, and fintech applications. Built backend APIs, designed UI/UX flows in Figma, and developed responsive frontend features.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Python</span>
+            <span class="tech-badge">Next.js</span>
+            <span class="tech-badge">Flask</span>
+            <span class="tech-badge">React</span>
+            <span class="tech-badge">JSON</span>
+            <span class="tech-badge">Figma</span>
+            <span class="tech-badge">Bitbucket</span>
+          </div>
+          <div class="project-card__links">
+            <button class="btn btn--primary" id="ludayGalleryBtn" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              Screenshots
+            </button>
+          </div>
+        </article>
+
+        <!-- Written Works divider -->
+        <div class="projects__divider reveal">
+          <span class="projects__divider-line"></span>
+          <span class="projects__divider-label">Written Works</span>
+          <span class="projects__divider-line"></span>
+        </div>
+
+        <!-- Paper: Bachelor Thesis -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Bachelor Thesis &middot; AI &amp; Cloud Reporting</span>
+            <h3 class="project-card__title">Evaluating the Reliability of LLM-Generated Insights in Automated Cloud Reporting</h3>
+            <span class="project-card__meta">KTH Royal Institute of Technology &middot; 2026</span>
+          </div>
+          <p class="project-card__description">With Majd Matloob, in collaboration with Zelly AB. Compared five LLM configurations &mdash; two ungrounded baselines, standard RAG, traceable RAG with source citations and RAG with self-validation &mdash; on an Azure cloud-reporting prototype. Source citations raised non-technical readers' trust the most, while even the best set-ups missed some security-critical details, so AI reports should serve as decision support. In Swedish with an English abstract.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">LLM Evaluation</span>
+            <span class="tech-badge">RAG</span>
+            <span class="tech-badge">Azure OpenAI</span>
+            <span class="tech-badge">Traceability</span>
+            <span class="tech-badge">Open Access</span>
+          </div>
+          <div class="project-card__links">
+            <a href="https://urn.kb.se/resolve?urn=urn:nbn:se:kth:diva-382849" class="btn btn--primary" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+              Read on DiVA
+            </a>
+          </div>
+        </article>
+
+        <!-- Paper: AI Agent Architecture -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Course Paper &middot; AI &amp; Architecture</span>
+            <h3 class="project-card__title">Designing an AI Agent Architecture for B2B Sales Development</h3>
+            <span class="project-card__meta">Kristianstad University &middot; 2026</span>
+          </div>
+          <p class="project-card__description">An architecture design for an AI agent system that perceives signals from CRM and messaging channels, builds structured context, prioritizes leads, and supports outreach — with emphasis on human-centered automation, auditability, and Industry 5.0/6.0 principles.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">AI Agents</span>
+            <span class="tech-badge">LLM</span>
+            <span class="tech-badge">B2B Sales</span>
+            <span class="tech-badge">CRM Integration</span>
+            <span class="tech-badge">Human-in-the-Loop</span>
+          </div>
+          <div class="project-card__links">
+            <a href="Designing%20an%20AI%20Agent%20Architecture%20for%20Business-to-Business%20Sales%20Development%20-%20Ishar%20Zeito.docx" class="btn btn--primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Paper
+            </a>
+          </div>
+        </article>
+
+        <!-- Paper: Buffer Overflow Attacks -->
+        <article class="project-card reveal">
+          <div class="project-card__header">
+            <span class="project-card__category">Course Paper &middot; Cybersecurity</span>
+            <h3 class="project-card__title">Understanding Buffer Overflow Attacks</h3>
+            <span class="project-card__meta">Kristianstad University &middot; 2026</span>
+          </div>
+          <p class="project-card__description">An in-depth analysis of how memory vulnerabilities emerge, why they remain relevant, and how they can be prevented. Covers stack and heap overflows, real-world exploit cases, return-oriented programming, and modern defense mechanisms like ASLR, DEP, and stack canaries.</p>
+          <div class="project-card__tech">
+            <span class="tech-badge">Cybersecurity</span>
+            <span class="tech-badge">Memory Safety</span>
+            <span class="tech-badge">C / Low-Level</span>
+            <span class="tech-badge">Exploit Analysis</span>
+            <span class="tech-badge">ASLR / DEP</span>
+          </div>
+          <div class="project-card__links">
+            <a href="Ishar%20Zeito_Understanding%20Buffer%20Overflow%20Attacks.docx" class="btn btn--primary" download>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download Paper
+            </a>
+          </div>
+        </article>
+
+      </div>
+
+    </div>
+  </section>
+
+
+    <!-- Skills Section -->
+  <section class="section skills" id="skills">
+    <div class="container">
+      <h2 class="section__title reveal"><span class="letter" style="--i:0">S</span><span class="letter" style="--i:1">k</span><span class="letter" style="--i:2">i</span><span class="letter" style="--i:3">l</span><span class="letter" style="--i:4">l</span><span class="letter" style="--i:5">s</span><span class="letter" style="--i:6">&nbsp;</span><span class="letter" style="--i:7">&amp;</span><span class="letter" style="--i:8">&nbsp;</span><span class="letter" style="--i:9">T</span><span class="letter" style="--i:10">e</span><span class="letter" style="--i:11">c</span><span class="letter" style="--i:12">h</span><span class="letter" style="--i:13">n</span><span class="letter" style="--i:14">o</span><span class="letter" style="--i:15">l</span><span class="letter" style="--i:16">o</span><span class="letter" style="--i:17">g</span><span class="letter" style="--i:18">i</span><span class="letter" style="--i:19">e</span><span class="letter" style="--i:20">s</span></h2>
+      <div class="skills__grid">
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-group__icon"><path d="M18 10h-1.26A8 8 0 109 20h9a5 5 0 000-10z"/></svg>
+            Microsoft &amp; Azure
+          </h3>
+          <div class="skill-group__items">
+            <span class="skill-item">Azure Functions</span>
+            <span class="skill-item">Static Web Apps</span>
+            <span class="skill-item">Key Vault</span>
+            <span class="skill-item">Entra ID</span>
+            <span class="skill-item">Microsoft Graph</span>
+            <span class="skill-item">Azure OpenAI</span>
+            <span class="skill-item">Azure DevOps</span>
+            <span class="skill-item">Bicep</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-group__icon"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            Power Platform &amp; Dynamics 365
+          </h3>
+          <div class="skill-group__items">
+            <span class="skill-item">Power Apps (Code Apps)</span>
+            <span class="skill-item">Power Automate</span>
+            <span class="skill-item">Dataverse</span>
+            <span class="skill-item">Business Central</span>
+            <span class="skill-item">Dynamics 365 CRM</span>
+            <span class="skill-item">Microsoft 365</span>
+            <span class="skill-item">Intune</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-group__icon"><path d="M12 18h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/></svg>
+            Frontend
+          </h3>
+          <div class="skill-group__items">
+            <span class="skill-item">TypeScript</span>
+            <span class="skill-item">JavaScript</span>
+            <span class="skill-item">Vue 3</span>
+            <span class="skill-item">React</span>
+            <span class="skill-item">Next.js</span>
+            <span class="skill-item">Tailwind CSS</span>
+            <span class="skill-item">HTML5</span>
+            <span class="skill-item">CSS3</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-group__icon"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            Backend
+          </h3>
+          <div class="skill-group__items">
+            <span class="skill-item">Java</span>
+            <span class="skill-item">Spring Boot</span>
+            <span class="skill-item">Python</span>
+            <span class="skill-item">Flask</span>
+            <span class="skill-item">Node.js</span>
+            <span class="skill-item">REST APIs</span>
+            <span class="skill-item">Kotlin</span>
+            <span class="skill-item">C</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-group__icon"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.66 3.58 3 8 3s8-1.34 8-3V5M4 12c0 1.66 3.58 3 8 3s8-1.34 8-3"/></svg>
+            Data &amp; DevOps
+          </h3>
+          <div class="skill-group__items">
+            <span class="skill-item">Dataverse</span>
+            <span class="skill-item">PostgreSQL</span>
+            <span class="skill-item">Table Storage</span>
+            <span class="skill-item">Redis</span>
+            <span class="skill-item">MariaDB</span>
+            <span class="skill-item">MongoDB</span>
+            <span class="skill-item">Docker</span>
+            <span class="skill-item">Nginx</span>
+            <span class="skill-item">Linux</span>
+            <span class="skill-item">Git / GitHub</span>
+            <span class="skill-item">CI/CD</span>
+            <span class="skill-item">Keycloak</span>
+          </div>
+        </div>
+
+        <div class="skill-group reveal">
+          <h3 class="skill-group__title">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="skill-group__icon"><rect x="5" y="5" width="14" height="14" rx="2"/><path d="M9 9h6v6H9zM9 2v3M15 2v3M9 19v3M15 19v3M2 9h3M2 15h3M19 9h3M19 15h3"/></svg>
+            AI &amp; Methods
+          </h3>
+          <div class="skill-group__items">
+            <span class="skill-item">LLM Integration</span>
+            <span class="skill-item">RAG &amp; LLM Evaluation</span>
+            <span class="skill-item">Prompt Engineering</span>
+            <span class="skill-item">Copilot &amp; Agents</span>
+            <span class="skill-item">OAuth 2.0 / MSAL</span>
+            <span class="skill-item">RBAC</span>
+            <span class="skill-item">Agile / Scrum</span>
+            <span class="skill-item">Figma / UI/UX</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <h2 class="section__title reveal"><span class="letter" style="--i:0">G</span><span class="letter" style="--i:1">e</span><span class="letter" style="--i:2">t</span><span class="letter" style="--i:3">&nbsp;</span><span class="letter" style="--i:4">I</span><span class="letter" style="--i:5">n</span><span class="letter" style="--i:6">&nbsp;</span><span class="letter" style="--i:7">T</span><span class="letter" style="--i:8">o</span><span class="letter" style="--i:9">u</span><span class="letter" style="--i:10">c</span><span class="letter" style="--i:11">h</span></h2>
+      <p class="contact__text reveal">Interested in working together or have a question? Feel free to reach out.</p>
+      <div class="contact__links reveal">
+        <a href="mailto:IsharZeito@gmail.com" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" class="contact-card__icon"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="M22 6l-10 7L2 6"/></svg>
+          <span class="contact-card__label">Email</span>
+          <span class="contact-card__value">IsharZeito@gmail.com</span>
+        </a>
+        <a href="https://github.com/Ishar-Zeito" target="_blank" rel="noopener" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="contact-card__icon"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+          <span class="contact-card__label">GitHub</span>
+          <span class="contact-card__value">Ishar-Zeito</span>
+        </a>
+        <a href="https://www.linkedin.com/in/ishar-zeito-8b04b7224/" target="_blank" rel="noopener" class="contact-card">
+          <svg viewBox="0 0 24 24" fill="currentColor" class="contact-card__icon"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          <span class="contact-card__label">LinkedIn</span>
+          <span class="contact-card__value">Ishar Zeito</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 Ishar Zeito. Built from scratch with vanilla HTML, CSS &amp; JS.</p>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" aria-label="Close">&times;</button>
+    <button class="lightbox__prev" id="lightboxPrev" aria-label="Previous">&lsaquo;</button>
+    <img class="lightbox__img" id="lightboxImg" src="" alt="">
+    <button class="lightbox__next" id="lightboxNext" aria-label="Next">&rsaquo;</button>
+    <span class="lightbox__counter" id="lightboxCounter"></span>
+  </div>
+
+  <!-- CV Sidebar Widget -->
+  <div class="cv-widget" id="cvWidget">
+    <button class="cv-widget__tab" id="cvTab" aria-label="View CV">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="20" height="20"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+      <span>CV</span>
+    </button>
+    <div class="cv-widget__panel" id="cvPanel">
+      <div class="cv-widget__header">
+        <h3 class="cv-widget__title">Curriculum Vitae</h3>
+        <button class="cv-widget__close" id="cvClose" aria-label="Close">&times;</button>
+      </div>
+      <div class="cv-widget__preview">
+        <iframe data-src="Ishar%20Zeito%20%E2%80%94%20CV.pdf?v=2026-12" class="cv-widget__iframe" title="CV Preview"></iframe>
+      </div>
+      <a href="Ishar%20Zeito%20%E2%80%94%20CV.pdf?v=2026-12" download="Ishar Zeito — CV.pdf" class="cv-widget__download btn btn--primary">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" style="margin-right:8px"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+        Download CV
+      </a>
+    </div>
+  </div>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top" id="scrollTopBtn" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M18 15l-6-6-6 6"/></svg>
+  </button>
+
+  <script src="js/main.js?v=4"></script>
+</body>
+</html>
