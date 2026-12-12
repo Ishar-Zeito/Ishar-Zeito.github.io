@@ -502,9 +502,9 @@ function initLightbox() {
   const ludayBtn = document.getElementById('ludayGalleryBtn');
   if (ludayBtn) {
     const ludayImages = [
-      'assets/images/Payment-Luday.png',
-      'assets/images/Pricing-Luday.png',
-      'assets/images/Settings-Luday.png'
+      'assets/images/Payment-Luday.webp',
+      'assets/images/Pricing-Luday.webp',
+      'assets/images/Settings-Luday.webp'
     ];
     ludayBtn.addEventListener('click', (e) => {
       e.preventDefault();
